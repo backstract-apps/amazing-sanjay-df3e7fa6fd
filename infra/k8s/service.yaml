@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: amazing-sanjay-df3e7fa6fd-srv
+spec:
+  selector:
+    app: amazing-sanjay-df3e7fa6fd
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
